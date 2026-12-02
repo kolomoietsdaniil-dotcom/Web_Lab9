@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Коломоєць Данііл Олегович">
+    <link rel="stylesheet" href="style.css">
+    <title>Лабораторна робота №9</title>
+</head>
+<body>
+<h1>Космічна медіабібліотека</h1>
+
+<form action="#">
+    <fieldset>
+        <legend>Навігація по медіабібліотеці</legend>
+        <label for="media-type">Тип ресурсу:</label>
+        <select id="media-type" name="media_type">
+            <option value="all">Усі файли</option>
+            <option value="video">Відео (Космос)</option>
+            <option value="audio">Аудіо (Ракета)</option>
+        </select>
+
+        <input type="search" name="query" placeholder="Пошук у бібліотеці...">
+        <input type="submit" value="Показати">
+    </fieldset>
+</form>
+
+    <h2>Відео на космічну тематику</h2>
+    <video width="480" height="270" controls>
+        <source src="space_1.mp4" type="video/mp4">
+        Ваш браузер не підтримує відео.
+    </video>
+     <video width="480" height="270" controls>
+        <source src="space_2.mp4" type="video/mp4">
+        Ваш браузер не підтримує відео.
+    </video>
+    <h2>Звук запуску космічної ракети</h2>
+    <audio controls>
+        <source src="rocket.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>
